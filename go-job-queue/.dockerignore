@@ -1,0 +1,25 @@
+# Git / VCS
+.git
+.github
+
+# Local env & secrets (keep .env.example template only)
+.env
+.env.*
+!.env.example
+
+# Build artifacts & logs
+bin/
+dist/
+tmp/
+*.log
+*.test
+coverage.out
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Local dev files not needed in image
+.gitignore
+compose.yaml
