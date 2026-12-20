@@ -3,7 +3,16 @@
 !.env.example
 
 *.log
+*.exe
+*.test
+*.out
+
 bin/
 dist/
-tmp/
-coverage.out
+coverage/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
